@@ -1,0 +1,14 @@
+[
+  {
+    "task": "clean kitchen"
+  },
+  {
+    "task": "clean bathroom"
+  },
+  {
+    "task": "fold laundry"
+  },
+  {
+    "task": "wash car"
+  }
+]
